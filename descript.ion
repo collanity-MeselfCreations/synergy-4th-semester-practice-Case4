@@ -1,0 +1,4 @@
+external Сюда следует положить GoogleTest.\nДолжно быть так "external/googletest"В
+interfaces Объявления классов и их методов
+tests Реализация модульных тестов
+CMakeLists.txt Инструкция для системы сборки CMake
